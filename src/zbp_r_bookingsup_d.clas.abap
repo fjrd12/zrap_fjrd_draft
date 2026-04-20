@@ -1,0 +1,5 @@
+CLASS zbp_r_bookingsup_d DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zr_travel_d_fj.
+ENDCLASS.
+
+CLASS zbp_r_bookingsup_d IMPLEMENTATION.
+ENDCLASS.
